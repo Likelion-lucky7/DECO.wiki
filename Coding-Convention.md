@@ -1,6 +1,6 @@
 [Airbnb code convention style](https://github.com/airbnb/javascript)을 주로 참고하여 작성되었습니다.
 
-##변수(함수) 명에 대한 Naming Convention
+## 변수(함수) 명에 대한 Naming Convention
 
 - 변수, 함수, 인스턴스
 변수, 함수, 인스턴스를 작성할 때는 *Camel Case(카멜 케이스)*를 사용합니다.
