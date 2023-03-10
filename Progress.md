@@ -1,5 +1,3 @@
-<h1>Progress</h1>
-
 <details>
  <summary>데일리 스크럼</summary>
  <ul>
