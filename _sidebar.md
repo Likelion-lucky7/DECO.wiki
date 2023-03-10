@@ -6,6 +6,26 @@
 
 ## [Project DECO](https://github.com/Likelion-lucky7/DECO)
 
-## [Progress](https://github.com/Likelion-lucky7/DECO/wiki/Progress)
+## progress
+<details>
+<summary>데일리 스크럼</summary>
+<ul>
+<li></li>
+</ul>
+</details>
+
+<details>
+ <summary>마일스톤 스프린트 회의</summary>
+ <ul>
+  <li></li>
+ </ul>
+</details>
+
+<details>
+ <summary>마일스톤 스프린트 리뷰</summary>
+ <ul>
+  <li></li>
+ </ul>
+</details>
 
 
