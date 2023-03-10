@@ -23,10 +23,10 @@
 4. 개조식 구문으로 작성
 
 
-📝 예시1
+예시1
 Feat: “추가 채팅기능 구현”
 
-📝 예시2
+예시2
 Docs: “Edit [[README.md](http://readme.md/)](http://README.md) 수정”
 
 
@@ -38,12 +38,12 @@ Docs: “Edit [[README.md](http://readme.md/)](http://README.md) 수정”
 2.  줄 수 제한없이 최대한 상세히 작성
 3.  **어떻게 변경 했는지** 보다 **무엇을 변경했는지**, **왜 변경했는지** 설명
 
-📝 예시1
+예시1
 채팅방 Entity 및 Dto 생성
 채팅 Controller 생성
 WebSocketConfiguration 작성
     
-📝 예시2
+예시2
 최신화된 API 기반으로 API 명세서 수정
     
 ## Footer(꼬리말) 작성 규칙
@@ -61,7 +61,7 @@ WebSocketConfiguration 작성
 | Related to | 해당 커밋에 관련된 이슈번호 |
 
 
-📝 예시
+예시
 Ref: #23
 Related to: #1
     
