@@ -23,6 +23,7 @@
 <details>
  <summary>마일스톤 스프린트 리뷰</summary>
 
+- [스프린트 1 리뷰](https://github.com/Likelion-lucky7/DECO/wiki/%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%EB%A6%AC%EB%B7%B0)
 </details>
 
 
