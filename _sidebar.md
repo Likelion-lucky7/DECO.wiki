@@ -6,6 +6,6 @@
 
 ## [Project DECO](https://github.com/Likelion-lucky7/DECO)
 
-## progress
+## [Progress](https://github.com/Likelion-lucky7/DECO/wiki/Progress)
 
 
