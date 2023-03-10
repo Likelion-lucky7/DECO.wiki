@@ -20,7 +20,7 @@
 
 - [스프린트 1 회의](https://github.com/Likelion-lucky7/DECO/wiki/%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%ED%9A%8C%EC%9D%98)
 - [스프린트 2 회의]()
-- [스프린트 3 회의](https://github.com/Likelion-lucky7/DECO/마일스톤스프린트3회의)
+- [스프린트 3 회의](https://github.com/Likelion-lucky7/DECO/wiki/%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3-%ED%9A%8C%EC%9D%98)
  
 </details>
 
