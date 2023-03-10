@@ -30,6 +30,7 @@ Feat: “추가 채팅기능 구현”
 Docs: “Edit [[README.md](http://readme.md/)](http://README.md) 수정”
 
 
+
 ## Body(본문) 작성 규칙
     
 :  코드를 **무엇을+왜** 변경했는지 설명
@@ -45,7 +46,9 @@ WebSocketConfiguration 작성
     
 예시2
 최신화된 API 기반으로 API 명세서 수정
-    
+
+
+
 ## Footer(꼬리말) 작성 규칙
     
 : 유형과 이슈로 구성 “유형: #이슈no” 형태
