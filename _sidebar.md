@@ -2,7 +2,7 @@
 
 ## [Coding Convention](https://github.com/Likelion-lucky7/DECO/wiki/Coding-Convention)
 
-## [Commit Convention](https://github.com/Likelion-lucky7/DECO/wiki/Commit-convention)
+## [Commit Convention](https://github.com/Likelion-lucky7/DECO/wiki/Commit-Convention)
 
 ## [Project Backlog](https://github.com/orgs/Likelion-lucky7/projects/1)
 
