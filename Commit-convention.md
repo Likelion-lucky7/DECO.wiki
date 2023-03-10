@@ -1,9 +1,3 @@
-<p>&lt;/aside&gt;</p>
-</li>
-</ul>
-<!--EndFragment-->
-</body>
-</html>
 # Type(제목) 작성 규칙
 
 - 자주 쓰는 것만 뽑아서 정렬 → 최대한 다양하게
