@@ -3,6 +3,29 @@
 
 
 ## 구성원
+# :sparkling_heart: Team member
+<table>
+<thead>
+<tr>
+<th>김하연</th>
+<th>박세명</th>
+<th>:crown:이동경</th>
+<th>이예솔</th>
+<th>홍자영</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><img width="200" height="200" src="https://cdn.discordapp.com/attachments/1045522121016758313/1083005630668865566/2023-03-08_9.37.39.png" alt="image"><div><strong></strong></div></td>
+<td align="center"><img width="200" height="200" src="https://cdn.discordapp.com/attachments/1045522121016758313/1083005205148336168/b6ecb352eab04852.png" alt="image"><div><strong></strong></div></td>
+<td align="center"><img width="200" height="200" src="https://cdn.discordapp.com/attachments/1045522121016758313/1083575310630539304/jeneralRam.jpg" alt="image"><div><strong></strong></div></td>
+<td align="center"><img width="200" height="200" src="https://cdn.discordapp.com/attachments/1045522121016758313/1083004811588403281/image.png" alt="image"><div><strong></strong></div></td>
+<td align="center"><img width="200" height="200" src="https://cdn.discordapp.com/attachments/1045522121016758313/1083005559978070126/AREmoji_20230308_190408.jpg" alt="image"><div><strong></strong></div></td>
+
+
+</tr>
+</tbody>
+</table>
 
 
 ## 데일리 스크럼
