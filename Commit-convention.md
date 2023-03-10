@@ -17,59 +17,41 @@
 
 📒 **제목**
 
-<aside>
 📢 1. 최대 50글자 이내로 작성
 2. 영문 표기 시 동사원형을 가장 앞에 명시(첫 글자는 대문자)
 3. 한글 표기 시 “수정”,”추가” 등의 명령어로 시작
 4. 개조식 구문으로 작성
 
-</aside>
 
-<aside>
 📝 예시1
 Feat: “추가 채팅기능 구현”
 
-</aside>
-
-<aside>
 📝 예시2
 Docs: “Edit [[README.md](http://readme.md/)](http://README.md) 수정”
 
-</aside>
 
 ## Body(본문) 작성 규칙
     
 :  코드를 **무엇을+왜** 변경했는지 설명
-<aside>
+
 📢 1.  한 줄 당 최대 72자 이내로 작성
 2.  줄 수 제한없이 최대한 상세히 작성
 3.  **어떻게 변경 했는지** 보다 **무엇을 변경했는지**, **왜 변경했는지** 설명
 
-</aside>
-
-<aside>
 📝 예시1
 채팅방 Entity 및 Dto 생성
 채팅 Controller 생성
 WebSocketConfiguration 작성
     
-</aside>
-    
-<aside>
 📝 예시2
 최신화된 API 기반으로 API 명세서 수정
-
-</aside>
     
 ## Footer(꼬리말) 작성 규칙
     
 : 유형과 이슈로 구성 “유형: #이슈no” 형태
     
-<aside>
 📢 1.  꼬리말은 Optional(없으면 안적어도 🙆‍♀️)
 2.  여러 개의 이슈 번호를 적을 때는 쉼표로 구분
-
-</aside>
 
 | 이슈 유형 | 의미 |
 | --- | --- |
@@ -78,9 +60,8 @@ WebSocketConfiguration 작성
 | Ref | 참고해야할 이슈 |
 | Related to | 해당 커밋에 관련된 이슈번호 |
 
-<aside>
+
 📝 예시
 Ref: #23
 Related to: #1
     
-</aside>
