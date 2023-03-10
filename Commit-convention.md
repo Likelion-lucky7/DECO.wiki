@@ -37,7 +37,7 @@ Docs: “Edit [[README.md](http://readme.md/)](http://README.md) 수정”
 
 </aside>
 
-- Body(본문) 작성 규칙
+## Body(본문) 작성 규칙
     
     :  코드를 **무엇을+왜** 변경했는지 설명
     
@@ -62,7 +62,7 @@ Docs: “Edit [[README.md](http://readme.md/)](http://README.md) 수정”
     
     </aside>
     
-- Footer(꼬리말) 작성 규칙
+## Footer(꼬리말) 작성 규칙
     
     : 유형과 이슈로 구성 “유형: #이슈no” 형태
     
