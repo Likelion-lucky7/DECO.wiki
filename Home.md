@@ -40,3 +40,6 @@
 
 
 ## 마일스톤 스프린트 회의
+|Sprint1|Sprint2|Sprint3|
+|---|---|---|
+|[3월 10일 ~ 14일](https://github.com/Likelion-lucky7/DECO/wiki/%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%ED%9A%8C%EC%9D%98)|[3월 15일 ~ 21일](https://github.com/Likelion-lucky7/DECO/wiki/%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2-%ED%9A%8C%EC%9D%98)|[3월 22일 ~ 28일](https://github.com/Likelion-lucky7/DECO/wiki/%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3-%ED%9A%8C%EC%9D%98)
