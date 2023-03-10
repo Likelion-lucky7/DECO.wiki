@@ -1,4 +1,4 @@
-## Home
+## [Home](https://github.com/Likelion-lucky7/DECO/wiki)
 
 ## [Coding Convention](https://github.com/Likelion-lucky7/DECO/wiki/Coding-Convention)
 
