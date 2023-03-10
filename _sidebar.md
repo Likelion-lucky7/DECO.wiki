@@ -4,7 +4,7 @@
 
 ## [Commit Convention](https://github.com/Likelion-lucky7/DECO/wiki/Commit-Convention)
 
-## [Project Backlog](https://github.com/orgs/Likelion-lucky7/projects/1)
+## [Product Backlog](https://github.com/orgs/Likelion-lucky7/projects/1)
 
 ## [Project DECO](https://github.com/Likelion-lucky7/DECO)
 
