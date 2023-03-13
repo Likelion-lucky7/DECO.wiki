@@ -34,7 +34,7 @@
 |---|---|---|---|---|---|---|
 | | | |1|2|3|4|
 |5|6|7|8|9|[10](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.10-%EA%B8%88%EC%9A%94%EC%9D%BC)|[11](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.11-%ED%86%A0%EC%9A%94%EC%9D%BC)|
-|[12](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.12-%EC%9D%BC%EC%9A%94%EC%9D%BC)|13|[14](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.14-%ED%99%94%EC%9A%94%EC%9D%BC)|15|16|17|18|
+|[12](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.12-%EC%9D%BC%EC%9A%94%EC%9D%BC)|[13](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.13-%EC%9B%94%EC%9A%94%EC%9D%BC)|[14](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.14-%ED%99%94%EC%9A%94%EC%9D%BC)|15|16|17|18|
 |19|20|21|22|23|24|25|
 |26|27|28|29|30|31|
 
