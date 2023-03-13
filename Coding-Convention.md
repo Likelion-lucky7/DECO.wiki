@@ -68,6 +68,13 @@ if(trigger) {
 - Component일 때는 Pascal Case를 사용합니다.
 - 그 외에는 Camel Case 를 사용합니다.
 
+## Branch Naming
+
+- 브랜치명 끝에 #이슈번호 붙이기 <br/>
+ex) `branch#1`
+- 브랜치명 단어 구분은 -로 <br/>
+ex) `branch-for-check#1`
+
 
 ## Others
 
