@@ -8,6 +8,8 @@
 
 ## [Product Backlog](https://github.com/orgs/Likelion-lucky7/projects/1)
 
+## [운영규칙](https://github.com/Likelion-lucky7/DECO/wiki/%EC%9A%B4%EC%98%81%EA%B7%9C%EC%B9%99)
+
 ## [Project DECO](https://github.com/Likelion-lucky7/DECO)
 
 ## progress
