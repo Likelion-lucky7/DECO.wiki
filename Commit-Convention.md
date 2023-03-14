@@ -14,6 +14,7 @@
     - `Rename` : 파일명 또는 폴더명, 기능의 이름 수정
     - `Remove`:  파일 삭제만 진행한 경우
     - `Setting` : Eslint, dependency, config 파일 등의 수정 사항
+    - `Move` : 파일 이동
 
 📒 **제목**
 
