@@ -22,7 +22,7 @@
 - [03.13 월요일](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.13-%EC%9B%94%EC%9A%94%EC%9D%BC)
 - [03.14 화요일](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.14-%ED%99%94%EC%9A%94%EC%9D%BC)
 - [03.15 수요일](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.15-%EC%88%98%EC%9A%94%EC%9D%BC)
-- [03.16 목요일]()
+- [03.16 목요일](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.16-%EB%AA%A9%EC%9A%94%EC%9D%BC)
 
 </details>
 
