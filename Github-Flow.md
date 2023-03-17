@@ -1,6 +1,7 @@
-![image](https://user-images.githubusercontent.com/119571031/224556047-a1771e83-c006-402a-9cd3-1cb99696ec58.png)
 
-test tool을 사용하지 않아서 main에서 test라는 브랜치를 추가로 운용
+![github-flow](https://user-images.githubusercontent.com/119571031/225786117-5477f758-0cc9-47d9-b49e-21d95a3c68ee.png)
+
+test tool을 사용하지 않아서 main에서 test라는 브랜치를 만듦
 
 1. test 브랜치를 기본으로 각자 브랜치 생성
 2. 작업 후 push -> Pull Request
