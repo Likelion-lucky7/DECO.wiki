@@ -1,9 +1,12 @@
 ![image](https://user-images.githubusercontent.com/119571031/224556047-a1771e83-c006-402a-9cd3-1cb99696ec58.png)
 
-1. main 브랜치 클론
-2. 각자 브랜치 생성
-3. 작업 후 push -> Pull Request
-4. review <br/>
-4-1. 수정할 사항이 있으면 수정 후 push <br/>
-4-2. 수정할 사항이 없다면 merge
-5. main 브랜치 pull
+test tool을 사용하지 않아서 main에서 test라는 브랜치를 추가로 운용
+
+1. test 브랜치를 기본으로 각자 브랜치 생성
+2. 작업 후 push -> Pull Request
+3. review <br/>
+3-1. 수정할 사항이 있으면 수정 후 push <br/>
+3-2. 수정할 사항이 없다면 2명 이상의 찬성으로 merge
+4. test 브랜치 pull 후 테스트
+5-1. 오류가 없다면 main브랜치로 PR 후 merge
+5-2. 오류가 있으면 해당 브랜치 또는 수정용 브랜치에서 수정 후 PR, merge -> 다시 4번으로
