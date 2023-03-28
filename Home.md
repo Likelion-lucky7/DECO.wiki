@@ -36,7 +36,7 @@
 |5|6|7|8|9|[10](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.10-%EA%B8%88%EC%9A%94%EC%9D%BC)|[11](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.11-%ED%86%A0%EC%9A%94%EC%9D%BC)|
 |[12](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.12-%EC%9D%BC%EC%9A%94%EC%9D%BC)|[13](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.13-%EC%9B%94%EC%9A%94%EC%9D%BC)|[14](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.14-%ED%99%94%EC%9A%94%EC%9D%BC)|[15](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.15-%EC%88%98%EC%9A%94%EC%9D%BC)|[16](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.16-%EB%AA%A9%EC%9A%94%EC%9D%BC)|[17](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.17-%EA%B8%88%EC%9A%94%EC%9D%BC)|18|
 |19|[20](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.20-%EC%9B%94%EC%9A%94%EC%9D%BC)|[21](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.21-%ED%99%94%EC%9A%94%EC%9D%BC)|[22](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.22-%EC%88%98%EC%9A%94%EC%9D%BC)|[23](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.23-%EB%AA%A9%EC%9A%94%EC%9D%BC)|[24](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.24-%EA%B8%88%EC%9A%94%EC%9D%BC)|25|
-|26|[27](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.27-%EC%9B%94%EC%9A%94%EC%9D%BC)|28|29|30|31|
+|26|[27](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.27-%EC%9B%94%EC%9A%94%EC%9D%BC)|[28](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-03.28-%ED%99%94%EC%9A%94%EC%9D%BC)|29|30|31|
 
 
 ## 마일스톤 스프린트 회의
