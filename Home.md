@@ -42,7 +42,7 @@
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 | | | | | | |1|
-|2|[3](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.03-%EC%9B%94%EC%9A%94%EC%9D%BC)|4|5|6|7|8|
+|2|[3](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.03-%EC%9B%94%EC%9A%94%EC%9D%BC)|[4](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.04-%ED%99%94%EC%9A%94%EC%9D%BC)|5|6|7|8|
 |9|10|11|12|13|14|15|
 
 
