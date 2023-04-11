@@ -43,7 +43,7 @@
 |---|---|---|---|---|---|---|
 | | | | | | |1|
 |2|[3](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.03-%EC%9B%94%EC%9A%94%EC%9D%BC)|[4](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.04-%ED%99%94%EC%9A%94%EC%9D%BC)|[5](https://github.com/Likelion-lucky7/DECO/wiki/04.-05-%EC%88%98%EC%9A%94%EC%9D%BC)|[6](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.06-%EB%AA%A9%EC%9A%94%EC%9D%BC)|[7](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.07-%EA%B8%88%EC%9A%94%EC%9D%BC)|8|
-|9|[10](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.10-%EC%9B%94%EC%9A%94%EC%9D%BC)|11|12|13|14|15|
+|9|[10](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.10-%EC%9B%94%EC%9A%94%EC%9D%BC)|[11](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.11-%ED%99%94%EC%9A%94%EC%9D%BC)|12|13|14|15|
 
 
 ## 마일스톤 스프린트 회의
