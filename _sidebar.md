@@ -38,6 +38,7 @@
 - [04.07 금요일](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.07-%EA%B8%88%EC%9A%94%EC%9D%BC)
 - [04.10 월요일](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.10-%EC%9B%94%EC%9A%94%EC%9D%BC)
 - [04.11 화요일 슬비쌤 멘토링](https://github.com/Likelion-lucky7/DECO/wiki/23%EB%85%84-04.11-%ED%99%94%EC%9A%94%EC%9D%BC)
+- [04.12 수요일]()
 </details>
 
 <details>
